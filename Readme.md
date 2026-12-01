@@ -48,6 +48,10 @@ Without `SMTP_HOST`, emails are not actually delivered; they are only logged.
 
 Send the token as `Authorization: Bearer <token>`.
 
+## Postman
+Import `docs/postman_collection.json` into Postman and run requests 1 to 13 in order
+(tokens and event id are saved automatically; base URL is `http://localhost:3000`).
+
 ## Structure (MVC)
 ```
 server.js                          server start (calls connectDB)
@@ -71,7 +75,6 @@ src/services/email.js              async email sending
 src/utils/                         asyncHandler, validators
 tests/api.test.js                  Jest + Supertest tests
 ```
-
 
 npm init -y
 npm install express mongoose bcryptjs jsonwebtoken nodemailer dotenv
